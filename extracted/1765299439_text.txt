@@ -1,0 +1,120 @@
+Software Architecture – Designing System Architecture for 
+a Project 
+ 
+Introduction to Software Architecture 
+What is Software Architecture? 
+Software architecture is the high-level structure of a software system, the discipline of creating 
+such structures, and the documentation of these structures. It defines how components interact, 
+how the system is deployed, and how it evolves over time. 
+Why Is It Important? 
+ Ensures scalability and maintainability 
+ Helps in risk management 
+ Guides development teams 
+ Supports decision making early in the project 
+Key Concepts 
+Term 	Description 
+Components Individual parts/modules of the system 
+Connectors How components communicate (APIs, HTTP, etc.) 
+Configurations How components and connectors are arranged 
+ 
+Real-World Example: 
+Project: E-commerce web application 
+High-level components: 
+ Frontend (React) 
+ Backend (Node.js/Express) 
+ Database (MongoDB) 
+ Authentication Service 
+ Payment Gateway 
+ 
+Assignment: 
+1. What is the main purpose of software architecture?
+
+2. Name two reasons why good architecture matters in a project. 
+ 
+Architecture Styles and Patterns 
+Common Architectural Styles 
+Style 	Description 	Use Case 
+Layered System organized in layers (UI, Logic, Data) Enterprise apps 
+Microservices Independent services communicate via APIs Scalable systems 
+Monolithic Single unit system 	Small/early-stage apps 
+Event-Driven Components communicate through events Real-time apps 
+Client-Server Client requests, server responds Web and mobile apps 
+ 
+Example: 
+Microservices Architecture for a Video Streaming Platform 
+ Auth Service 
+ Video Encoding Service 
+ Streaming Service 
+ Subscription Service 
+ Analytics Service 
+Each service is deployed and scaled independently. 
+ 
+������ Key Pattern: Model-View-Controller (MVC) 
+ Model: Business logic & data (e.g., User, Product) 
+ View: User interface (e.g., HTML/CSS, React) 
+ Controller: Handles user input and updates model/view 
+ 
+Designing the Architecture – Step-by-Step 
+Step 1: Define Requirements 
+ Functional: What should the system do? (e.g., "Users can register") 
+ Non-functional: Performance, Security, Scalability, etc. 
+Step 2: Identify Major Components
+
+ User Interface 
+ Business Logic 
+ Data Storage 
+ Third-party Integrations 
+Step 3: Choose Architecture Style 
+Select based on: 
+ Project size 
+ Team skill 
+ Required scalability 
+ Deployment needs 
+ 
+Define Component Interactions 
+Use diagrams (UML, C4 model) to show: 
+ How data flows 
+ API endpoints 
+ Event flows (in event-driven systems) 
+ 
+Example: 
+Blog Website Architecture (Layered) 
+Client (Browser) 
+     ↓ 
+Web Server (Express.js) 
+     ↓ 
+App Logic (Node.js) 
+     ↓ 
+Database (MongoDB) 
+ 
+Step 5: Address Cross-cutting Concerns 
+ Logging 
+ Authentication/Authorization 
+ Monitoring 
+ Caching
+
+Tools, Documentation & Best Practices 
+Tools for Architecture Design 
+Tool 	Use 
+Lucidchart / Draw.io Create architecture diagrams 
+C4 Model Visual modeling at multiple abstraction levels 
+UML Tools Class diagrams, sequence diagrams 
+Archimate Enterprise architecture modeling 
+ 
+Documentation Tips 
+ Keep architecture docs updated 
+ Include diagrams, justifications, and decisions 
+ Store in project wiki, Notion, or README 
+ 
+Best Practices 
+ Design for change – make systems modular 
+ Use interface abstraction to reduce tight coupling 
+ Think about security from day one 
+ Validate architecture with prototypes or POCs 
+ Don’t over-engineer – use simple solutions where possible 
+ 
+Summary 
+ Software architecture is critical for successful project delivery. 
+ Choose the right style based on project needs. 
+ Document and communicate architecture clearly. 
+ Use tools and patterns that match your team’s strengths.

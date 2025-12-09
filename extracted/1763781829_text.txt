@@ -1,0 +1,96 @@
+Software Requirements and Their Analysis 
+ 
+Understanding Software Requirements 
+What Are Software Requirements? 
+Software requirements are detailed descriptions of a system’s functionality, constraints, and 
+interactions that a software product must fulfill to satisfy user and business needs. 
+They form the foundation for: 
+ Design 
+ Development 
+ Testing 
+ Deployment 
+Requirements can be functional or non-functional: 
+Type 	Description 
+Functional What the system should do (e.g., "The system shall allow users to log in.") 
+Non-Functional How the system should behave (e.g., performance, security, usability) 
+ 
+Why Are Software Requirements Important? 
+ Guide software design and architecture 
+ Reduce development errors 
+ Align stakeholder expectations 
+ Serve as the basis for verification and validation 
+ 
+Types of Requirements: 
+Type 	Description 
+Business Requirements High-level goals of the organization or customer 
+User Requirements Tasks the users need the system to perform 
+System Requirements Detailed functional and non-functional specifications 
+Interface Requirements Defines how the system interacts with other systems or users
+
+Software Requirements Analysis 
+ 
+What is Requirements Analysis? 
+Requirements Analysis is the process of: 
+ Gathering 
+ Interpreting 
+ Validating 
+ Documenting 
+... the needs and constraints of stakeholders. 
+This step ensures the development team understands what is required before designing or 
+coding. 
+ 
+Activities in Requirements Analysis: 
+1. Elicitation 
+o Interviews, surveys, brainstorming, use cases 
+o Example: Interviewing HR to understand features needed in a payroll system. 
+2. Modeling 
+o Representing requirements via diagrams (UML, flowcharts) 
+o Example: Use Case Diagrams for login flow. 
+3. Validation 
+o Ensuring correctness, completeness, and agreement 
+o Example: Reviewing requirements with clients to avoid misinterpretation. 
+4. Specification 
+o Documenting requirements in clear, structured formats 
+o Example: Creating a Software Requirements Specification (SRS) document. 
+ 
+Key Stakeholders in Requirements Analysis: 
+ Customers: Define what they want. 
+ End-users: Provide insights into usability. 
+ Business Analysts: Bridge gap between business and technical teams. 
+ Developers/Testers: Implement and verify requirements.
+
+Example of Requirement Analysis: 
+ Project: Online Bookstore 
+ Functional Requirement: "Users can search for books by title or author." 
+ Analysis: Discuss with users → Model search flow → Validate with mock-ups → 
+Document in SRS. 
+ 
+Qualities of Good Requirements & Examples 
+ 
+Qualities of Good Software Requirements 
+To avoid costly mistakes, requirements should be: 
+Quality 	Description 
+Correct Accurately represents the user’s need 
+Unambiguous One interpretation only 
+Complete All scenarios and conditions covered 
+Consistent No conflicting requirements 
+Verifiable Can be tested or measured 
+Feasible Can be implemented within constraints 
+Necessary Contributes to achieving business goals 
+Traceable Can be linked to source and throughout the development lifecycle 
+ 
+Examples  
+1. ✅ Good Requirement 
+o "The system shall allow users to reset their password using their registered email 
+address." 
+o Why? It is clear, specific, testable, and relevant. 
+2. ❌ Bad Requirement 
+o "The system should be user-friendly." 
+o Why not? It's ambiguous. What does "user-friendly" mean? Needs clarification or 
+measurable terms. 
+3. ✅ Verifiable Requirement 
+o "The system shall respond to 95% of search queries within 2 seconds." 
+o Why? This is measurable and testable — a performance benchmark. 
+4. ❌ Unfeasible Requirement 
+o "The system shall process 1 million transactions per second on a mobile phone." 
+o Why not? It's unrealistic for the hardware, making it not feasible.

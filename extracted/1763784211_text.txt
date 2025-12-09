@@ -1,0 +1,48 @@
+1. Kernel
+The kernel is the core part of an operating system. It manages hardware resources and allows software
+to run. Key functions include process management, memory allocation, file system handling, and
+device control.
+Related topic: Kernel types
+- Monolithic kernel: All core services run in kernel space (Linux).
+- Microkernel: Only essential services in kernel space; the rest run in user space (Minix).
+- Hybrid kernel: Mix of both (Windows, macOS).
+2. Shell
+The shell is the interface between the user and the OS. It interprets commands and executes them
+through the kernel.
+Types:
+- Command-line shells: Bash, Zsh, Fish (Linux); PowerShell, CMD (Windows).
+- Graphical shells: GNOME Shell, Windows Explorer.
+Related topic: Shell scripting
+Shells can run scripts to automate tasks such as file backups or system checks.
+3. OS (Operating System)
+The OS is system software that manages computer hardware and provides services for applications.
+Main components:
+- Kernel
+- Shell
+- File system
+- System utilities
+- Device drivers
+Related topic: OS architecture
+- User space vs. kernel space
+- System calls
+
+- Memory and process isolation
+4. Linux Commands
+Linux commands are used through the terminal to perform actions such as navigating, managing files,
+and controlling processes.
+Examples:
+- ls, cd, pwd
+- cat, nano, vim
+- chmod, chown
+- grep, find
+- ps, top, kill
+Related topic: Package managers (apt, dnf, pacman).
+5. Windows CMD
+CMD is Windows’ legacy command-line interface. It runs batch commands and automates tasks with
+.bat scripts.
+Examples:
+- dir, cd
+- copy, move, del
+- tasklist, taskkill
+Related topic: PowerShell
+PowerShell offers advanced scripting and object-based pipelines.
